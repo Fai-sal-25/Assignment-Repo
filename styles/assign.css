@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Azeret+Mono:ital,wght@0,100..900;1,100..900&display=swap');
+/* font-family: "Azeret Mono", monospace; */
+
+
+/* header style */
+
+.head{
+  display: flex;
+  justify-content: space-between;
+}
+.name{
+  color: #0D1321;
+  font-size: 28px;
+  font-weight: 800;
+  margin-top: 50px;
+}
+.btn{
+  color: #0D1321;
+  font-weight: bold;
+  padding: 24px 17px;
+  border-radius: 8px;
+  margin-top: 43px;
+  height: 60px;
+}
+/* body styles */
+.hero-sec{
+  background-image: url(../assets/Hero-bg.png);
+  margin-top: 131px;
+  height: 652px;
+}
+.hero-div{
+  height: 581px;
+
+  margin-top: 26px
+  
+
+}
+.grp{
+  text-align: center;
+}
+.hero-tl{
+  font-size: 48px;
+  font-weight: 800;
+  line-height: 68px;
+  color: #0D1321;
+  text-align: center;
+}
+
+.hero-des{
+  font-size: 16px;
+  opacity: 70%;
+  line-height: 26px;
+  color: #0D1321;
+  text-align: center;
+}
+.btn-2{
+  color: #FFFFFF;
+  font-size: 20px;
+  font-weight: 600;
+  padding: 24px 20px;
+  background-color: #0D1321;
+  border-radius: 8px;
+}
+
+.banner-sec{
+padding: 97px 80px;
+margin: 92px 140px 72px 160px;
+}
+
+
+.ban-div1{
+  text-align: center;
+}
+
+.ban-tl{
+  font-size: 32px;
+  font-weight: 900;
+  color: #0D1321;
+}
+
+.add1{
+display: flex;
+justify-content: space-between;
+}
+
+.add-tl{
+  font-size: 24px;
+  font-weight: bold;
+}
+.btn-3{
+  padding: 20px 12px;
+  color: #0D1321;
+  opacity: 70%;
+  border-radius: 5px;
+  width: 171px;
+  height: 47px;
+  text-align: center;
+}
+
+.add-2{
+  display: flex;
+  justify-content: space-between;
+}
+
+.mb{
+  margin-bottom: 48px;
+}
+a{
+  color: #0D1321;
+  font-weight: bold;
+}
+
+.ls{
+  background-image: url(../assets/handshake.jpg);
+  margin: 92px 140px 72px 160px;
+  text-align: center;
+}
+/* shared styles */
+.text-alignment{
+  text-align: center;
+}
+.visibility{
+opacity: 70%;
+}
